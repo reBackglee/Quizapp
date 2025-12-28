@@ -5,7 +5,7 @@ Bu proje, **React** ve **Vite** teknolojileri kullanılarak geliştirilmiş, int
 ## 🔗 Canlı Demo (Live Preview)
 Projenin çalışan halini incelemek için aşağıdaki bağlantıya tıklayın:
 
-👉 **[Canlı Siteyi Görüntüle]([LİNKİ_BURAYA_YAPIŞTIR](https://wonderful-chebakia-0c223f.netlify.app/))**
+👉 **[Canlı Siteyi Görüntüle]([[[LİNKİ_BURAYA_YAPIŞTIR](https://wonderful-chebakia-0c223f.netlify.app/)](https://wonderful-chebakia-0c223f.netlify.app/)])**
 
 ---
 
